@@ -1,0 +1,6 @@
+{
+  "name": "Restaurante Los Narcisos",
+  "description": "Sitio web corporativo y profesional del restaurante Los Narcisos en Ambato, Ecuador. Cuenta con menú interactivo, carrito de pedidos por WhatsApp y formulario de reservas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
